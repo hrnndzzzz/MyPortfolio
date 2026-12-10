@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JASPER ROBIN HERNANDEZ</title>
+<meta name="description" content="SmartEvent: a mobile app capstone project for La Consolacion University Philippines.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.add('js')</script>
+<script src="motion.js" defer></script>
+</head>
+<body>
+
+<header class="hero" id="top">
+  <nav class="simple" aria-label="Main">
+    <ul>
+      <li><a class="label" href="index.html#projects">← All work</a></li>
+      <li><a class="label" href="index.html#contact">Contact</a></li>
+      <li><a class="label" href="Jasper%20Robin%20Hernandez%20-%20OJT%20-%20Resume.pdf" target="_blank" rel="noopener">Resume</a></li>
+    </ul>
+  </nav>
+
+  <div class="hero-cream" aria-hidden="true"></div>
+  <div class="hero-wave" aria-hidden="true"></div>
+  <h1 class="display headline long">SmartEvent</h1>
+  <div class="display headline long on-blob" aria-hidden="true">SmartEvent</div>
+
+  <p class="label side l1"><strong>Capstone Project</strong>Mobile app</p>
+  <p class="label side l2"><strong>Lead Developer</strong>Backend</p>
+  <p class="label side r1">Capstone<strong>2026</strong></p>
+
+  <div class="hero-phone">
+    <div class="phone"><img src="smartevent/01-dashboard.webp" alt="SmartEvent dashboard screen" width="800" height="1709"></div>
+  </div>
+
+  <a class="cta-circle" href="#snapshots">See<br>screens</a>
+  <div class="stripes" aria-hidden="true"></div>
+</header>
+
+<main>
+  <section id="overview" aria-labelledby="overview-title">
+    <h2 class="display section-title" id="overview-title">Overview</h2>
+    <div class="overview-grid">
+      <div>
+        <p>SmartEvent is a mobile app for student organizations at La Consolacion University Philippines. It covers the whole life of a campus event: proposals and multi-step approvals, budgets and expenses with receipt scanning, event-linked inventory, and financial reports. It replaces the spreadsheet-based tracking organizations used before, with automatic expense deductions and low-balance alerts.</p>
+        <p>As Lead Developer I focused on the backend: a FastAPI REST API on Supabase PostgreSQL, role-based access for seven roles scoped by department and organization, and integrations for receipt OCR (Gemini), file storage and email (Resend). The backend is covered by 600+ automated tests.</p>
+      </div>
+      <div>
+        <dl class="facts">
+          <dt class="label">Role</dt><dd>Lead Developer — Backend</dd>
+          <dt class="label">Type</dt><dd>Capstone project, CITE, 2026</dd>
+          <dt class="label">Platform</dt><dd>Mobile (Flutter)</dd>
+          <dt class="label">Mobile</dt><dd><ul class="tags"><li>Flutter</li><li>Dart</li><li>Provider</li><li>SQLite (offline)</li></ul></dd>
+          <dt class="label">Backend</dt><dd><ul class="tags"><li>Python</li><li>FastAPI</li><li>SQLAlchemy</li><li>Pydantic</li><li>JWT + Argon2 auth</li><li>ReportLab (PDF)</li><li>pytest</li><li>Docker</li></ul></dd>
+          <dt class="label">Data &amp; services</dt><dd><ul class="tags"><li>PostgreSQL</li><li>Supabase (Storage)</li><li>Gemini API (OCR)</li><li>Resend</li></ul></dd>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <section id="snapshots" aria-labelledby="snapshots-title">
+    <h2 class="display section-title" id="snapshots-title">Snapshots</h2>
+    <p class="shots-intro">Real screens from the app. Tap any phone to enlarge.</p>
+    <ul class="shots">
+      <li><figure>
+        <a class="shot-view" href="smartevent/01-dashboard.webp"><div class="phone"><img src="smartevent/01-dashboard.webp" alt="SmartEvent dashboard: 28 events, budget left, items awaiting review and low stock" loading="lazy" width="800" height="1709"></div></a>
+        <figcaption><span class="display shot-num">01</span><strong class="shot-title">Dashboard</strong><span class="shot-desc">Events, budget left, pending reviews and low stock at a glance.</span></figcaption>
+      </figure></li>
+      <li><figure>
+        <a class="shot-view" href="smartevent/02-proposal-start.webp"><div class="phone"><img src="smartevent/02-proposal-start.webp" alt="Start of the Student Activity Proposal form, choosing in campus, off campus or online" loading="lazy" width="800" height="1709"></div></a>
+        <figcaption><span class="display shot-num">02</span><strong class="shot-title">Start a proposal</strong><span class="shot-desc">The university's activity proposal form, digitized: in campus, off campus or online.</span></figcaption>
+      </figure></li>
+      <li><figure>
+        <a class="shot-view" href="smartevent/03-approval-status.webp"><div class="phone"><img src="smartevent/03-approval-status.webp" alt="Approval status of an event: adviser review and admin approval done, now with the signatories" loading="lazy" width="800" height="1708"></div></a>
+        <figcaption><span class="display shot-num">03</span><strong class="shot-title">Approval status</strong><span class="shot-desc">Adviser, admin, then signatories, with the review history kept.</span></figcaption>
+      </figure></li>
+      <li><figure>
+        <a class="shot-view" href="smartevent/04-proposal-form.webp"><div class="phone"><img src="smartevent/04-proposal-form.webp" alt="Proposal form with six parts marked Filled in, Started or Not yet, and a print button" loading="lazy" width="800" height="1708"></div></a>
+        <figcaption><span class="display shot-num">04</span><strong class="shot-title">Proposal form</strong><span class="shot-desc">Six parts tracked from "Filled in" to "Not yet", printable for signing.</span></figcaption>
+      </figure></li>
+      <li><figure>
+        <a class="shot-view" href="smartevent/05-money.webp"><div class="phone"><img src="smartevent/05-money.webp" alt="Money screen: allocated, spent, left and pending amounts with links to expenses, receipts, income and budget categories" loading="lazy" width="800" height="1710"></div></a>
+        <figcaption><span class="display shot-num">05</span><strong class="shot-title">Money</strong><span class="shot-desc">Allocated, spent, left and pending, plus expenses, receipts and income.</span></figcaption>
+      </figure></li>
+      <li><figure>
+        <a class="shot-view" href="smartevent/06-reports.webp"><div class="phone"><img src="smartevent/06-reports.webp" alt="Financial reports with allocation versus actual, expense distribution and income source charts" loading="lazy" width="800" height="1708"></div></a>
+        <figcaption><span class="display shot-num">06</span><strong class="shot-title">Financial reports</strong><span class="shot-desc">Allocation vs actual, expense distribution and where the money came from.</span></figcaption>
+      </figure></li>
+      <li><figure>
+        <a class="shot-view" href="smartevent/07-inventory.webp"><div class="phone"><img src="smartevent/07-inventory.webp" alt="Inventory grouped by location, with stock counts and status filters" loading="lazy" width="800" height="1706"></div></a>
+        <figcaption><span class="display shot-num">07</span><strong class="shot-title">Inventory</strong><span class="shot-desc">Stock by location, changed only through recorded movements.</span></figcaption>
+      </figure></li>
+    </ul>
+  </section>
+
+  <section id="features" aria-labelledby="features-title">
+    <h2 class="display section-title" id="features-title">Key features</h2>
+    <div class="features">
+      <div><span class="display">01</span><h3>Event approvals</h3><p>SmartEvent digitalizes Student Activity Proposals that can generate a digital trail as well as from filling out forms digitally to have a ready to print generated pdf file. Proposals move through adviser, admin and institutional signatories in order. Nobody can approve their own request, and rejected proposals can be fixed and resubmitted with their history kept.</p></div>
+      <div><span class="display">02</span><h3>Finance &amp; receipts</h3><p>Treasurers log expenses and income against category and event budgets. Receipts are scanned with Gemini OCR and checked for duplicates before review.</p></div>
+      <div><span class="display">03</span><h3>Inventory &amp; reports</h3><p>Event-linked stock with a full movement ledger, plus weekly, semester and school-year financial reports exported as PDF, CSV or HTML.</p></div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="cta-title">
+    <h2 class="display section-title" id="cta-title">Like what you see?</h2>
+    <p>Want something like this built, or want to talk about how it works?</p>
+    <div class="contact-row">
+      <a class="btn green" href="index.html#contact">Let's talk</a>
+      <a class="btn light" href="index.html#projects">Back to all work</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="stripes" aria-hidden="true"></div>
+  <div class="row label"><span>© 2026 Jasper Robin Hernandez</span><a href="#top">Back to top ↑</a></div>
+</footer>
+<a class="to-top" href="#top" aria-label="Back to top">↑</a>
+<dialog class="cert-viewer shot-viewer" aria-labelledby="shot-viewer-title">
+  <div class="cert-viewer-bar"><span class="label" id="shot-viewer-title"></span><button type="button" aria-label="Close">×</button></div>
+  <img alt="">
+</dialog>
+<script>
+  // Snapshot links open the screenshot in a pop-up; without JS they just open the image file.
+  const viewer = document.querySelector('.shot-viewer'), viewerImg = viewer.querySelector('img');
+  document.querySelectorAll('.shot-view').forEach(a => a.addEventListener('click', e => {
+    e.preventDefault();
+    viewer.querySelector('#shot-viewer-title').textContent = 'SmartEvent · ' + a.closest('figure').querySelector('.shot-title').textContent;
+    viewerImg.src = a.href; viewerImg.alt = a.querySelector('img').alt;
+    viewer.showModal();
+  }));
+  viewer.querySelector('button').addEventListener('click', () => viewer.close());
+  viewer.addEventListener('click', e => { if (e.target === viewer) viewer.close(); });
+  const toTop = document.querySelector('.to-top');
+  // hidden at the top and on the last section, where the footer has its own Back to top link
+  const lastSection = document.getElementById('contact');
+  addEventListener('scroll', () => toTop.classList.toggle('show', scrollY > innerHeight * .6 && lastSection.getBoundingClientRect().top > innerHeight * .5), { passive: true });
+</script>
+</body>
+</html>
